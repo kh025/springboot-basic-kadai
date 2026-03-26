@@ -12,6 +12,7 @@
 	<artifactId>spring_kadai_form</artifactId>
 	<version>0.0.1-SNAPSHOT</version>
 	<name>spring_kadai_form</name>
+
 	<description>Demo project for Spring Boot</description>
 	<url/>
 	<licenses>
